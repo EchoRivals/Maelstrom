@@ -10,13 +10,13 @@ Maelstrom saves every match and every player you meet, and shows it in game when
 <p align="center">Download, double-click, press <strong>INSTALL</strong>.<br>
 <a href="https://github.com/EchoRivals/deadlockplayertracker/releases">All releases</a> · <a href="https://discord.com/invite/EVe73fBsbp">Get a testing key on Discord</a></p>
 
-## See who's in your game
+## See your lobbies stats
 
 Hold **Tab** in a match. Each player's win rate shows under their hero. Point at a player to see their rank, their recent games, and how you've done with and against them.
 
 ![Holding Tab shows win rates under each hero; pointing at one opens the player's card](media/tab-overlay.gif)
 
-*Player names in these pictures are made up. The in-game pictures are illustrations: the game itself can't be recorded here.*
+
 
 ## Rate players after the match
 
