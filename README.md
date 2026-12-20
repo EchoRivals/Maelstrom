@@ -11,65 +11,69 @@
 
 ## Recognize a name? Hold Tab.
 
-![Illustrated Tab overlay showing HungryMuffin’s win rates, recent form and shared matches](media/tab-overlay.gif)
+See whether you’ve teamed up before and how those games went, right in the match.
 
-Hold **Tab** in a match to see each player’s win rate under their hero. Hover over a name to see their rank, how often they win on that hero, and your record with and against them.
+![A pointer moves to Haze and opens HungryMuffin’s card with rank, win rates, recent form and shared results](media/tab-overlay.gif)
 
-*The app clips use made-up demo players. The Tab, voting, live chance, Discord and update previews are illustrations.*
+*The app clips use made-up players. The in-game pictures, Discord card and update notice are illustrations.*
 
 ## Vote after the match
 
-Pick **Good**, **Neutral** or **Bad** on the end screen, then choose a reason. Turn on **Community votes** in Settings to share your votes and see what other players noticed. A player’s **Social score** shows one number and the most common reason, like **Social score +6, mostly Good teammate**.
+Pick **Good**, **Neutral** or **Bad** and choose a reason. Turn on **Community votes** in Settings to share your votes and see each player’s Social score.
 
-![Post-game vote buttons, a reason menu and a Social score of −6, mostly Griefing / throwing](media/voting.png)
+![Post-match votes and a reason menu for frozen_ferret, with Social score −6, mostly Griefing / throwing](media/voting.png)
 
 ## Scout both teams before the first fight
 
-Open **Current match** in the app as you load in to see everyone’s rank, hero and win rates. The opening win estimate weighs both teams’ records, ranks and hero picks. Click a name for a closer look.
+Open **Current match** as you load in. Maelstrom flags players you’ve rated before.
 
-![Current match compares the teams and opens CosmicPenguin36’s player card](media/lobby.gif)
+![The opening win estimate, both teams and CosmicPenguin36’s player card](media/lobby.gif)
 
-### Follow your live chance to win
+### Follow your chance to win
 
-How much did that comeback change things? Compare your live chance to win with the opening estimate as the match unfolds.
+Compare the live estimate with your starting odds and see which team leads in souls.
 
-![Live chance at 18 minutes and 42 seconds compared with the opening estimate](media/live-chance.png)
+![Two teams of six and a live chance of 64% at 18:42, up from 52% at the start](media/live-chance.png)
 
-## Find anyone you’ve played with
+## Find someone you played with
 
-Search **Players** by name or by a note you wrote. Even if you only met once, you can still find them.
+Forgot their name? Search **Players** for a word from a note you wrote.
 
-![Typing cosmic narrows the player list to matching names](media/search.gif)
+![Typing a name narrows the list of past players](media/search.gif)
 
-### Pick up where you left off
+### Remember how you played together
 
-Open a player’s page to compare your record as teammates and opponents, then revisit your shared matches. Give them a rating or leave yourself a note like “Called every rotation.”
+Leave a note for next time, like “Called every rotation.”
 
-![A player page with a 57–39 teammate record, notes and shared matches](media/player.gif)
+![A player’s page shows your record together and against each other, their heroes and your notes](media/player.gif)
 
-## Revisit every match
+## Revisit the turning point
 
-Maelstrom saves each match automatically after it ends. Results can take a few minutes to appear. Filter by hero or result, then open the scoreboard to see the swings in souls and everyone’s final items.
+Open a match to see when the souls lead changed hands. Results can take a few minutes to appear after a game ends.
 
-![Match history opens a victory with a souls graph and the team scoreboard](media/match.gif)
+![Match history opens a souls graph and a scoreboard with everyone’s stats and items](media/match.gif)
 
-## Learn when you win
+## Find your best time to play
 
-Open **Your stats** to find your strongest hours and see how you do after a loss. Check which heroes you win with most and which teammates bring out your best.
+Check **Your stats** to see whether you tend to bounce back after a loss.
 
-![Your stats scrolls from all-time totals to a breakdown of when you win](media/stats.gif)
-
-![Demo results showing a 76% win rate on Saturday mornings across 38 games](media/best-hours.png)
+![Your stats moves from career totals to your best hours, days and teammates](media/stats.gif)
 
 ## Let friends follow along on Discord
 
-With Discord open, your status can show your hero, the match clock and your chance to win. After a win, friends can see your final score. Turn it off anytime under **Settings → Appearance**.
+Show your hero, the match clock and your chance to win. Turn it off anytime in **Settings → Appearance**.
 
-![Discord activity during a match, between games and after a win](media/discord.png)
+![Discord activity while playing Haze, between games and after a win](media/discord.png)
+
+## Make the Tab card yours
+
+Adjust the colors, size and background in **Overlay**. Check the preview before your next match.
+
+![Overlay settings with a live preview of the player card and controls for its contents and appearance](media/overlay-settings.gif)
 
 ## Update in one click
 
-When Maelstrom finds a new release, press **UPDATE**. It installs the update and reopens with your ratings, matches and settings intact.
+Press **UPDATE** when a release is ready. Maelstrom reopens with your ratings, matches and settings intact.
 
 ![Update ready notice and the Update button](media/update.png)
 
