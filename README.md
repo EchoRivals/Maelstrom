@@ -2,113 +2,102 @@
 
 <h1 align="center">Maelstrom</h1>
 
-<p align="center">A Windows app and in-game overlay for Deadlock that remembers everyone you play with.</p>
+<p align="center">Know who you're playing with in Deadlock.<br>
+Maelstrom saves every match and every player you meet, and shows it in game when you hold Tab.</p>
 
 <h2 align="center"><a href="https://github.com/EchoRivals/deadlockplayertracker/releases/latest/download/MaelstromSetup.exe">Download Maelstrom for Windows</a></h2>
 
 <p align="center">Download, double-click, press <strong>INSTALL</strong>.<br>
-<a href="https://github.com/EchoRivals/deadlockplayertracker/releases">All releases</a> · <a href="https://discord.com/invite/EVe73fBsbp">Get a private testing key on Discord</a></p>
+<a href="https://github.com/EchoRivals/deadlockplayertracker/releases">All releases</a> · <a href="https://discord.com/invite/EVe73fBsbp">Get a testing key on Discord</a></p>
 
-## Recognize a name? Hold Tab.
+## See who's in your game
 
-See whether you’ve teamed up before and how those games went, right in the match.
+Hold **Tab** in a match. Each player's win rate shows under their hero. Point at a player to see their rank, their recent games, and how you've done with and against them.
 
-![A pointer moves to Haze and opens HungryMuffin’s card with rank, win rates, recent form and shared results](media/tab-overlay.gif)
+![Holding Tab shows win rates under each hero; pointing at one opens the player's card](media/tab-overlay.gif)
 
-*The app clips use made-up players. The in-game pictures, Discord card and update notice are illustrations.*
+*Player names in these pictures are made up. The in-game pictures are illustrations: the game itself can't be recorded here.*
 
-## Vote after the match
+## Rate players after the match
 
-Pick **Good**, **Neutral** or **Bad** and choose a reason. Turn on **Community votes** in Settings to share your votes and see each player’s Social score.
+When the game ends, mark anyone **Good**, **Neutral** or **Bad** and pick a reason. Turn on **Community votes** in Settings to share your votes and see each player's **Social score**, built from everyone's votes.
 
-![Post-match votes and a reason menu for frozen_ferret, with Social score −6, mostly Griefing / throwing](media/voting.png)
+![The end screen with a vote next to each player, a list of reasons, and a Social score of −6, mostly Griefing / throwing](media/voting.png)
 
-## Scout both teams before the first fight
+## Your odds before the game starts
 
-Open **Current match** as you load in. Maelstrom flags players you’ve rated before.
+Open **Current match** in the app while the game loads. You'll see your chance to win, then both teams with each player's rank and win rate. Click a player for more about them.
 
-![The opening win estimate, both teams and CosmicPenguin36’s player card](media/lobby.gif)
+![Current match: your chance to win, both teams, and one player's card](media/lobby.gif)
 
-### Follow your chance to win
+### Your odds during the game
 
-Compare the live estimate with your starting odds and see which team leads in souls.
+Your chance to win updates every few seconds as the match goes on, from the souls lead, levels and lanes.
 
-![Two teams of six and a live chance of 64% at 18:42, up from 52% at the start](media/live-chance.png)
+![Live chance to win at 64%, up from 52% before the match](media/live-chance.png)
 
-## Find someone you played with
+## Look up anyone you've played with
 
-Forgot their name? Search **Players** for a word from a note you wrote.
+Every player you meet is saved. Search by their name, or by a word from a note you left about them.
 
-![Typing a name narrows the list of past players](media/search.gif)
+![Searching the list of everyone you've played with](media/search.gif)
 
-### Remember how you played together
+Open a player to see your record on the same team and against them, their best heroes, and your notes.
 
-Leave a note for next time, like “Called every rotation.”
+![A player's page: your record together, their heroes and your notes](media/player.gif)
 
-![A player’s page shows your record together and against each other, their heroes and your notes](media/player.gif)
+## Every match, saved
 
-## Revisit the turning point
+Each match is saved after it ends. Open one to see how the souls lead swung, and everyone's stats and items.
 
-Open a match to see when the souls lead changed hands. Results can take a few minutes to appear after a game ends.
+![Opening a match: the souls lead over time, then everyone's stats and items](media/match.gif)
 
-![Match history opens a souls graph and a scoreboard with everyone’s stats and items](media/match.gif)
+## Learn when you play best
 
-## Find your best time to play
+**Your stats** shows your best heroes, your best times and days to play, and how you do after a loss.
 
-Check **Your stats** to see whether you tend to bounce back after a loss.
+![Your stats: totals, best heroes, then your best times to play](media/stats.gif)
 
-![Your stats moves from career totals to your best hours, days and teammates](media/stats.gif)
+## Show your game on Discord
 
-## Let friends follow along on Discord
+Your Discord status can show your hero, the match time and your chance to win. You can turn it off in **Settings**.
 
-Show your hero, the match clock and your chance to win. Turn it off anytime in **Settings → Appearance**.
+![Discord status while playing, between games, and after a win](media/discord.png)
 
-![Discord activity while playing Haze, between games and after a win](media/discord.png)
+## Choose what the Tab card shows
 
-## Make the Tab card yours
+On the **Overlay** page, pick which stats the card shows and change its colors and size. The preview updates as you go.
 
-Adjust the colors, size and background in **Overlay**. Check the preview before your next match.
-
-![Overlay settings with a live preview of the player card and controls for its contents and appearance](media/overlay-settings.gif)
-
-## Update in one click
-
-Press **UPDATE** when a release is ready. Maelstrom reopens with your ratings, matches and settings intact.
-
-![Update ready notice and the Update button](media/update.png)
+![The Overlay page with a live preview of the Tab card](media/overlay-settings.gif)
 
 ## Getting started
 
-**You’ll need** 64-bit Windows 10 or 11 and Deadlock on Steam. WebView2 comes with Windows 11 and with Edge on Windows 10.
+**You'll need** Windows 10 or 11 (64-bit) and Deadlock on Steam.
 
-1. **Install Maelstrom.** [Download the installer](https://github.com/EchoRivals/deadlockplayertracker/releases/latest/download/MaelstromSetup.exe), double-click it and press **INSTALL**. Steam will restart once.
-2. **Enter your key.** During private testing, Maelstrom asks for a product key (`DEAD-XXXXX-XXXXX-XXXXX`) the first time you open it. Get yours from [Discord](https://discord.com/invite/EVe73fBsbp).
-3. **Check Steam’s Play button.** The installer usually sets it up for you. If you still need to set it up, open **Overlay** in Maelstrom and do it in one click.
-4. **Play Deadlock.** Press **Play** in Steam, join a match and hold **Tab**.
+1. **Install.** [Download the installer](https://github.com/EchoRivals/deadlockplayertracker/releases/latest/download/MaelstromSetup.exe), double-click it and press **INSTALL**. Steam closes and reopens once.
+2. **Enter your key.** Maelstrom is in testing, so it asks for a product key the first time it opens. Get one on [Discord](https://discord.com/invite/EVe73fBsbp).
+3. **Play.** Press **Play** in Steam as usual. Maelstrom opens with the game. In a match, hold **Tab**.
 
-You can turn off the overlay in **Settings**. You can also turn off **Open Maelstrom when Deadlock starts**.
+The app updates itself: when a new version is out, press **UPDATE** in the app. You can turn off the in-game overlay, or stop the app opening with the game, in **Settings**.
 
-## FAQ
+## Questions
 
-**Why does Windows SmartScreen say “Unknown publisher”?**  
-The installer isn’t code-signed yet. If you downloaded it from the [official releases page](https://github.com/EchoRivals/deadlockplayertracker/releases) and trust it, select **More info → Run anyway**.
+**Windows says "Unknown publisher". Is it safe?**  
+The installer isn't code-signed yet, so Windows warns about it. If you downloaded it from this page, click **More info → Run anyway**.
 
-**Will the overlay cost me frames?**  
-The overlay checks for changes every few seconds and does no work on each frame. If you notice a slowdown, switch it off in Settings to compare.
-
-**How do updates work?**  
-Maelstrom checks every three hours and when you return to the window. You can also use **Settings → Updates → Check now**. Each release lists a SHA-256 checksum, and Maelstrom checks the download against it before installing.
+**Does the overlay cost frames?**  
+It's built to be light: it updates every few seconds, not every frame. If you're unsure, turn it off in Settings and compare.
 
 **How do I uninstall?**  
-Use **Settings → Uninstall** in Maelstrom or **Installed apps** in Windows. Select **Keep my ratings, notes and match history** if you want them for a future reinstall.
+In the app: **Settings → Uninstall**. Or from **Installed apps** in Windows. You can keep your ratings, notes and matches in case you come back.
 
-**Where are the privacy policy and terms?**  
-Open **Settings** in Maelstrom to read both.
+**Where's the privacy policy?**  
+In the app, under **Settings**, along with the terms of use.
 
 ## Need help?
 
-[Join the Maelstrom Discord](https://discord.com/invite/EVe73fBsbp) for testing keys, setup help or questions about a match.
+Ask on the [Maelstrom Discord](https://discord.com/invite/EVe73fBsbp).
 
 ---
 
-Maelstrom is not affiliated with or endorsed by Valve.
+Maelstrom is a fan-made app. It isn't affiliated with or endorsed by Valve.
